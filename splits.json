@@ -1,0 +1,469 @@
+{
+  "seed": 42,
+  "data_dir": "data",
+  "classes": [
+    "Assault",
+    "Fighting",
+    "Kidnapping",
+    "Normal",
+    "Sudden_Running"
+  ],
+  "splits": {
+    "train": [
+      {
+        "path": "Assault/assault011_clip04.mp4",
+        "class": "Assault",
+        "group": "Assault/assault011_clip04"
+      },
+      {
+        "path": "Assault/assault024_clip02.mp4",
+        "class": "Assault",
+        "group": "Assault/assault024_clip02"
+      },
+      {
+        "path": "Assault/WhatsApp Video 2026-12-12 at 7.00.11 PM.mp4",
+        "class": "Assault",
+        "group": "Assault/WhatsApp Video 2026-12-12 at 7.00.11 PM"
+      },
+      {
+        "path": "Assault/assault018_clip02.mp4",
+        "class": "Assault",
+        "group": "Assault/assault018_clip02"
+      },
+      {
+        "path": "Assault/Assault018_x264.mp4",
+        "class": "Assault",
+        "group": "Assault/Assault018_x264"
+      },
+      {
+        "path": "Assault/assault011_clip03.mp4",
+        "class": "Assault",
+        "group": "Assault/assault011_clip03"
+      },
+      {
+        "path": "Assault/assault038_clip01.mp4",
+        "class": "Assault",
+        "group": "Assault/assault038_clip01"
+      },
+      {
+        "path": "Assault/assault011_clip02.mp4",
+        "class": "Assault",
+        "group": "Assault/assault011_clip02"
+      },
+      {
+        "path": "Assault/Assault020_x264.mp4",
+        "class": "Assault",
+        "group": "Assault/Assault020_x264"
+      },
+      {
+        "path": "Assault/assault039_clip01.mp4",
+        "class": "Assault",
+        "group": "Assault/assault039_clip01"
+      },
+      {
+        "path": "Assault/Assault027_x264.mp4",
+        "class": "Assault",
+        "group": "Assault/Assault027_x264"
+      },
+      {
+        "path": "Assault/assault039_clip02.mp4",
+        "class": "Assault",
+        "group": "Assault/assault039_clip02"
+      },
+      {
+        "path": "Assault/Assault038_x264.mp4",
+        "class": "Assault",
+        "group": "Assault/Assault038_x264"
+      },
+      {
+        "path": "Assault/Assault039_x264.mp4",
+        "class": "Assault",
+        "group": "Assault/Assault039_x264"
+      },
+      {
+        "path": "Assault/Assault011_x264.mp4",
+        "class": "Assault",
+        "group": "Assault/Assault011_x264"
+      },
+      {
+        "path": "Assault/Assault024_x264.mp4",
+        "class": "Assault",
+        "group": "Assault/Assault024_x264"
+      },
+      {
+        "path": "Assault/assault024_clip01.mp4",
+        "class": "Assault",
+        "group": "Assault/assault024_clip01"
+      },
+      {
+        "path": "Fighting/1DwRGRND_0.avi",
+        "class": "Fighting",
+        "group": "Fighting/1DwRGRND_0"
+      },
+      {
+        "path": "Fighting/1dsLuL5Lvbc_0.avi",
+        "class": "Fighting",
+        "group": "Fighting/1dsLuL5Lvbc"
+      },
+      {
+        "path": "Fighting/1dsLuL5Lvbc_1.avi",
+        "class": "Fighting",
+        "group": "Fighting/1dsLuL5Lvbc"
+      },
+      {
+        "path": "Fighting/1dsLuL5Lvbc_2.avi",
+        "class": "Fighting",
+        "group": "Fighting/1dsLuL5Lvbc"
+      },
+      {
+        "path": "Fighting/1dsLuL5Lvbc_3.avi",
+        "class": "Fighting",
+        "group": "Fighting/1dsLuL5Lvbc"
+      },
+      {
+        "path": "Fighting/0NWz-01A2yk_0.avi",
+        "class": "Fighting",
+        "group": "Fighting/0NWz-01A2yk"
+      },
+      {
+        "path": "Fighting/0NWz-01A2yk_1.avi",
+        "class": "Fighting",
+        "group": "Fighting/0NWz-01A2yk"
+      },
+      {
+        "path": "Fighting/1Kbw1bUw_1.avi",
+        "class": "Fighting",
+        "group": "Fighting/1Kbw1bUw_1"
+      },
+      {
+        "path": "Fighting/0lHQ2f0d_0.avi",
+        "class": "Fighting",
+        "group": "Fighting/0lHQ2f0d_0"
+      },
+      {
+        "path": "Fighting/0lHQ2f0d_1.avi",
+        "class": "Fighting",
+        "group": "Fighting/0lHQ2f0d_1"
+      },
+      {
+        "path": "Fighting/0Ow4cotKOuw_0.avi",
+        "class": "Fighting",
+        "group": "Fighting/0Ow4cotKOuw"
+      },
+      {
+        "path": "Fighting/0Ow4cotKOuw_1.avi",
+        "class": "Fighting",
+        "group": "Fighting/0Ow4cotKOuw"
+      },
+      {
+        "path": "Fighting/0Ow4cotKOuw_2.avi",
+        "class": "Fighting",
+        "group": "Fighting/0Ow4cotKOuw"
+      },
+      {
+        "path": "Fighting/0Ow4cotKOuw_3.avi",
+        "class": "Fighting",
+        "group": "Fighting/0Ow4cotKOuw"
+      },
+      {
+        "path": "Fighting/0Ow4cotKOuw_4.avi",
+        "class": "Fighting",
+        "group": "Fighting/0Ow4cotKOuw"
+      },
+      {
+        "path": "Fighting/0H2s9UJcNJ0_0.avi",
+        "class": "Fighting",
+        "group": "Fighting/0H2s9UJcNJ0"
+      },
+      {
+        "path": "Fighting/0H2s9UJcNJ0_2.avi",
+        "class": "Fighting",
+        "group": "Fighting/0H2s9UJcNJ0"
+      },
+      {
+        "path": "Fighting/0H2s9UJcNJ0_3.avi",
+        "class": "Fighting",
+        "group": "Fighting/0H2s9UJcNJ0"
+      },
+      {
+        "path": "Fighting/0H2s9UJcNJ0_4.avi",
+        "class": "Fighting",
+        "group": "Fighting/0H2s9UJcNJ0"
+      },
+      {
+        "path": "Fighting/0H2s9UJcNJ0_5.avi",
+        "class": "Fighting",
+        "group": "Fighting/0H2s9UJcNJ0"
+      },
+      {
+        "path": "Fighting/1Kbw1bUw_0.avi",
+        "class": "Fighting",
+        "group": "Fighting/1Kbw1bUw_0"
+      },
+      {
+        "path": "Fighting/0_DzLlklZa0_3.avi",
+        "class": "Fighting",
+        "group": "Fighting/0_DzLlklZa0"
+      },
+      {
+        "path": "Fighting/0_DzLlklZa0_4.avi",
+        "class": "Fighting",
+        "group": "Fighting/0_DzLlklZa0"
+      },
+      {
+        "path": "Fighting/0_DzLlklZa0_5.avi",
+        "class": "Fighting",
+        "group": "Fighting/0_DzLlklZa0"
+      },
+      {
+        "path": "Fighting/0_DzLlklZa0_6.avi",
+        "class": "Fighting",
+        "group": "Fighting/0_DzLlklZa0"
+      },
+      {
+        "path": "Fighting/0vasozvJYvk_0.avi",
+        "class": "Fighting",
+        "group": "Fighting/0vasozvJYvk"
+      },
+      {
+        "path": "Kidnapping/Arrest033_x264.mp4",
+        "class": "Kidnapping",
+        "group": "Kidnapping/Arrest033_x264"
+      },
+      {
+        "path": "Normal/0NqPsSHdri8_0.avi",
+        "class": "Normal",
+        "group": "Normal/0NqPsSHdri8"
+      },
+      {
+        "path": "Normal/0_DzLlklZa0_0.avi",
+        "class": "Normal",
+        "group": "Normal/0_DzLlklZa0"
+      },
+      {
+        "path": "Normal/0_DzLlklZa0_1.avi",
+        "class": "Normal",
+        "group": "Normal/0_DzLlklZa0"
+      },
+      {
+        "path": "Normal/0_DzLlklZa0_2.avi",
+        "class": "Normal",
+        "group": "Normal/0_DzLlklZa0"
+      },
+      {
+        "path": "Normal/0_DzLlklZa0_3.avi",
+        "class": "Normal",
+        "group": "Normal/0_DzLlklZa0"
+      },
+      {
+        "path": "Normal/0xoSMgad_0.avi",
+        "class": "Normal",
+        "group": "Normal/0xoSMgad_0"
+      },
+      {
+        "path": "Normal/0YbzxGPE_0.avi",
+        "class": "Normal",
+        "group": "Normal/0YbzxGPE_0"
+      },
+      {
+        "path": "Normal/0AvTZRYx_0.avi",
+        "class": "Normal",
+        "group": "Normal/0AvTZRYx_0"
+      },
+      {
+        "path": "Normal/0QSeuqzpcOQ_0.avi",
+        "class": "Normal",
+        "group": "Normal/0QSeuqzpcOQ"
+      },
+      {
+        "path": "Normal/0QSeuqzpcOQ_1.avi",
+        "class": "Normal",
+        "group": "Normal/0QSeuqzpcOQ"
+      },
+      {
+        "path": "Normal/0vasozvJYvk_0.avi",
+        "class": "Normal",
+        "group": "Normal/0vasozvJYvk"
+      },
+      {
+        "path": "Normal/0vasozvJYvk_1.avi",
+        "class": "Normal",
+        "group": "Normal/0vasozvJYvk"
+      },
+      {
+        "path": "Normal/0vasozvJYvk_2.avi",
+        "class": "Normal",
+        "group": "Normal/0vasozvJYvk"
+      },
+      {
+        "path": "Normal/_q5Nwh4Z6ao_0.avi",
+        "class": "Normal",
+        "group": "Normal/_q5Nwh4Z6ao"
+      },
+      {
+        "path": "Normal/_q5Nwh4Z6ao_1.avi",
+        "class": "Normal",
+        "group": "Normal/_q5Nwh4Z6ao"
+      },
+      {
+        "path": "Normal/_q5Nwh4Z6ao_2.avi",
+        "class": "Normal",
+        "group": "Normal/_q5Nwh4Z6ao"
+      },
+      {
+        "path": "Normal/_q5Nwh4Z6ao_3.avi",
+        "class": "Normal",
+        "group": "Normal/_q5Nwh4Z6ao"
+      },
+      {
+        "path": "Normal/_q5Nwh4Z6ao_4.avi",
+        "class": "Normal",
+        "group": "Normal/_q5Nwh4Z6ao"
+      },
+      {
+        "path": "Normal/_q5Nwh4Z6ao_5.avi",
+        "class": "Normal",
+        "group": "Normal/_q5Nwh4Z6ao"
+      },
+      {
+        "path": "Normal/_q5Nwh4Z6ao_6.avi",
+        "class": "Normal",
+        "group": "Normal/_q5Nwh4Z6ao"
+      },
+      {
+        "path": "Normal/_q5Nwh4Z6ao_7.avi",
+        "class": "Normal",
+        "group": "Normal/_q5Nwh4Z6ao"
+      },
+      {
+        "path": "Normal/0TFi8D8IBg4_0.avi",
+        "class": "Normal",
+        "group": "Normal/0TFi8D8IBg4"
+      },
+      {
+        "path": "Normal/0GGPb4iO_0.avi",
+        "class": "Normal",
+        "group": "Normal/0GGPb4iO_0"
+      },
+      {
+        "path": "Sudden_Running/running_test04_clip02.avi",
+        "class": "Sudden_Running",
+        "group": "Sudden_Running/running_test04_clip02"
+      },
+      {
+        "path": "Sudden_Running/running_test04_clip01.avi",
+        "class": "Sudden_Running",
+        "group": "Sudden_Running/running_test04_clip01"
+      }
+    ],
+    "val": [
+      {
+        "path": "Assault/assault020_clip01.mp4",
+        "class": "Assault",
+        "group": "Assault/assault020_clip01"
+      },
+      {
+        "path": "Assault/Assault034_x264.mp4",
+        "class": "Assault",
+        "group": "Assault/Assault034_x264"
+      },
+      {
+        "path": "Assault/Assault032_x264.mp4",
+        "class": "Assault",
+        "group": "Assault/Assault032_x264"
+      },
+      {
+        "path": "Assault/Assault051_x264.mp4",
+        "class": "Assault",
+        "group": "Assault/Assault051_x264"
+      },
+      {
+        "path": "Fighting/0TFi8D8IBg4_1.avi",
+        "class": "Fighting",
+        "group": "Fighting/0TFi8D8IBg4"
+      },
+      {
+        "path": "Fighting/1DwRGRND_1.avi",
+        "class": "Fighting",
+        "group": "Fighting/1DwRGRND_1"
+      },
+      {
+        "path": "Normal/0H2s9UJcNJ0_0.avi",
+        "class": "Normal",
+        "group": "Normal/0H2s9UJcNJ0"
+      },
+      {
+        "path": "Normal/0H2s9UJcNJ0_1.avi",
+        "class": "Normal",
+        "group": "Normal/0H2s9UJcNJ0"
+      },
+      {
+        "path": "Normal/0H2s9UJcNJ0_2.avi",
+        "class": "Normal",
+        "group": "Normal/0H2s9UJcNJ0"
+      },
+      {
+        "path": "Normal/_fPfNbHM16M_0.avi",
+        "class": "Normal",
+        "group": "Normal/_fPfNbHM16M"
+      },
+      {
+        "path": "Normal/_fPfNbHM16M_1.avi",
+        "class": "Normal",
+        "group": "Normal/_fPfNbHM16M"
+      },
+      {
+        "path": "Sudden_Running/running_test02_clip01.avi",
+        "class": "Sudden_Running",
+        "group": "Sudden_Running/running_test02_clip01"
+      }
+    ],
+    "test": [
+      {
+        "path": "Assault/assault018_clip01.mp4",
+        "class": "Assault",
+        "group": "Assault/assault018_clip01"
+      },
+      {
+        "path": "Assault/assault011_clip01.mp4",
+        "class": "Assault",
+        "group": "Assault/assault011_clip01"
+      },
+      {
+        "path": "Assault/Assault041_x264.mp4",
+        "class": "Assault",
+        "group": "Assault/Assault041_x264"
+      },
+      {
+        "path": "Assault/assault020_clip02.mp4",
+        "class": "Assault",
+        "group": "Assault/assault020_clip02"
+      },
+      {
+        "path": "Fighting/0lHQ2f0d_2.avi",
+        "class": "Fighting",
+        "group": "Fighting/0lHQ2f0d_2"
+      },
+      {
+        "path": "Fighting/0lHQ2f0d_3.avi",
+        "class": "Fighting",
+        "group": "Fighting/0lHQ2f0d_3"
+      },
+      {
+        "path": "Normal/0TP13Nyn_0.avi",
+        "class": "Normal",
+        "group": "Normal/0TP13Nyn_0"
+      },
+      {
+        "path": "Normal/_wVuRdfDHbE_0.avi",
+        "class": "Normal",
+        "group": "Normal/_wVuRdfDHbE"
+      },
+      {
+        "path": "Sudden_Running/running_test02_clip02.avi",
+        "class": "Sudden_Running",
+        "group": "Sudden_Running/running_test02_clip02"
+      }
+    ]
+  }
+}
